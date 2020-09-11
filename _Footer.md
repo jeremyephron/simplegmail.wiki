@@ -1,1 +1,1 @@
-If you have any questions, comments, or suggestions, feel free to [open an issue](https://github.com/jeremyephron/simple-gmail/issues/new/choose) or submit a pull request with your changes if you're up for it.
+If you have any questions, comments, or suggestions, feel free to [open an issue](https://github.com/jeremyephron/simple-gmail/issues/new/choose) or submit a pull request with your changes.
