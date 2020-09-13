@@ -20,7 +20,7 @@ The name of the user's client secret file. Default to "client_secret.json" if no
 
 ---
 
-[](#send-message)
+[cc](#send-message)
 ```python3
 Gmail.send_message(sender, to, subject='', msg_html=None, msg_plain=None, cc=None, bcc=None, attachments=None, signature=False, user_id='me')
 ```
