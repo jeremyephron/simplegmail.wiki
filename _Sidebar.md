@@ -1,8 +1,8 @@
-[Home](#home)
+[Home](home)
 
 ## Tutorial
 
-[Installation](#installation)
+[Installation](installation)
 
 [Getting Started](#getting-started)
 
