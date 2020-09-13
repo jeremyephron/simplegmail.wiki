@@ -1,6 +1,6 @@
 After downloading your Google API credentials and installing Simple Gmail (see [Installation](installation) if you have not done that yet), create a new `Gmail` object to get started:
 
-```
+```python3
 from simplegmail import Gmail
 
 gmail = Gmail()
@@ -10,7 +10,7 @@ The first time you create a new `Gmail` object, it will open a browser window to
 
 Now, you're all set to send, receive, and move around messages!
 
-```
+```python3
 gmail.send_message(
     sender='margaret@gmail.com',
     to='god@aol.com',
@@ -20,7 +20,7 @@ gmail.send_message(
 
 *A few hours later...*
 
-```
+```python3
 msgs = gmail.get_unread_inbox(query='god@aol.com')
 if msgs:
     # God responded!
