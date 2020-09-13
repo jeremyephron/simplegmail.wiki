@@ -84,3 +84,22 @@ The following convenience functions are provided with the same interface as `get
 - `get_spam_messages` (no `include_spam_trash` parameter)
 
 ---
+
+```python3
+Gmail.list_labels(self, user_id='me')
+```
+
+Retrieves all labels for the specified user.
+
+These Label objects are to be used with other functions like 
+`Message.modify_labels()`.
+
+**Parameters:**
+- `user_id`: *str* <br/>
+The user's email address. By default, the authenticated user.
+
+**Returns:**
+- `List[simplegmail.Label]`: A list of message objects.
+
+**Raises:**
+- `googleapiclient.errors.HttpError`: There was an error executing the HTTP request.
