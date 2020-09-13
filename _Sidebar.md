@@ -4,16 +4,16 @@
 
 [Installation](installation)
 
-[Getting Started](#getting-started)
+[Getting Started](getting-started)
 
 ## Basics
 
-[Reading Messages](#reading-messages)
+[Reading Messages](reading-messages)
 
-[Sending Messages](#sending-messages)
+[Sending Messages](sending-messages)
 
 ## Advanced Usage
 
 ## API
 
-[Gmail](#gmail)
+[Gmail](gmail)
