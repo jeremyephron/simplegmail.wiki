@@ -1,5 +1,11 @@
 # simplegmail.Gmail
 
+- [constructor](#constructor)
+- [`send_message`](#send_message)
+- [`get_messages`](#get_messages) and all convenience functions
+- [`list_labels`](#list_labels)
+
+[](#constructor)
 ```python3
 simplegmail.Gmail(client_secret_file='client_secret.json')
 ```
@@ -12,6 +18,7 @@ The name of the user's client secret file. Default to "client_secret.json" if no
 
 ---
 
+[](#send_message)
 ```python3
 Gmail.send_message(sender, to, subject='', msg_html=None, msg_plain=None, cc=None, bcc=None, attachments=None, signature=False, user_id='me')
 ```
@@ -48,6 +55,7 @@ The address of the sending account. 'me' for the default address associated with
 
 ---
 
+[](#get_messages)
 ```python3
 Gmail.get_messages(self, user_id='me', labels=None, query='', attachments='reference', include_spam_trash=False)
 ```
@@ -85,6 +93,7 @@ The following convenience functions are provided with the same interface as `get
 
 ---
 
+[](#list_labels)
 ```python3
 Gmail.list_labels(self, user_id='me')
 ```
