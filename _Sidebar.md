@@ -14,6 +14,8 @@
 
 ## Advanced Usage
 
+## Examples
+
 ## API
 
 [Gmail](gmail)
