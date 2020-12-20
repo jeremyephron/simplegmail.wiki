@@ -16,6 +16,8 @@
 
 ## Examples
 
+[Forwarding Messages](forwarding-messages)
+
 ## API
 
 [Gmail](gmail)
