@@ -37,3 +37,21 @@ query = construct_query(query_params)
 
 msgs = gmail.get_unread_messages(query=query)
 ```
+
+## Building More Complex Queries
+
+All the query parameters inside a dictionary will be AND'd together, while you can provide multiple dictionaries of queries to be OR'd together. For instance, if I wanted to match all unread messages received within the past two days that have a Google Drive attachment *or* unread messages received after December 1, 2020 that have a Word document attached, I can write:
+```python3
+query_params_1 = {
+    'newer_than': (2, 'day'),
+    'drive': True
+}
+query_params_2 = {
+    'after': '2020/12/01',
+    'spec_attachment': 'docx'
+}
+
+query = construct_query(query_params_1, query_params_2)
+# query = '{(newer_than:2d has:drive) (after:2020/12/01 filename:docx)}'
+
+msgs = gmail.get_unread_messages(query=query)
