@@ -12,6 +12,8 @@
 
 [Sending Messages](sending-messages)
 
+[Querying](querying)
+
 ## Advanced Usage
 
 ## Examples
