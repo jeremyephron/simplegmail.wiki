@@ -20,6 +20,8 @@
 
 [Forwarding Messages](forwarding-messages)
 
+[Downloading Embedded Images](downloading-embedded-images)
+
 ## API
 
 [Gmail](gmail)
